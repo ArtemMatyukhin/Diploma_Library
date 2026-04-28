@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Брянская областная библиотека им. Ф.И. Тютчева</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Библиотека им. Ф.И. Тютчева</h1>
+            <p>Интернет-витрина и бронирование</p>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Поиск книг по названию или автору...">
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="categories-panel">
+            <button class="category-btn active" data-category="all">Все книги</button>
+            <button class="category-btn" data-category="Детская">Детская</button>
+            <button class="category-btn" data-category="Научная">Научная</button>
+            <button class="category-btn" data-category="Художественная">Художественная</button>
+            <button class="category-btn" data-category="Технологическая">Технологическая</button>
+        </section>
+
+        <section class="filters-panel" id="filtersPanel"></section>
+
+        <section class="books-grid" id="booksGrid"></section>
+    </main>
+
+    <div class="floating-controls">
+        <button id="themeToggle" class="control-btn" title="Переключить тему">🌙</button>
+        <button id="cartBtn" class="control-btn cart-btn" onclick="openCartModal()">
+            🛒 <span id="cartCount">0</span>
+        </button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Адрес библиотеки</h3>
+                <p><a href="https://yandex.ru/maps/?text=Брянск,+площадь+Карла+Маркса,+5" target="_blank" class="footer-link">г. Брянск, площадь Карла Маркса, 5</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Связь с нами</h3>
+                <p>Приемная: <a href="tel:+74832742976" class="footer-link">+7 (4832) 74-29-76</a></p>
+                <p><a href="https://vk.com/libryansk" target="_blank" class="footer-link">Группа ВКонтакте</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Часы работы</h3>
+                <p>Пн-Чт: 10:00 – 20:00</p>
+                <p>Сб, Вс: 10:00 – 18:00</p>
+                <p style="color: #ef4444;">Пятница – выходной</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
